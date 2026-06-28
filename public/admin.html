@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+ <title>Admin Panel</title>
+ <style>
+  body{
+   margin:0;
+   font-family:Arial,sans-serif;
+   background:#f0f4f8;
+   display:flex;
+   justify-content:center;
+   align-items:center;
+   height:100vh;
+}
+
+.card{
+  background:white;
+  padding:40px;
+  border-radius:10px;
+  box-shadow:0 4px 12px rgba(0,0,0,0.1);
+  text-align:center;
+  width:400px;
+}
+
+h1{
+  color:#2c3e50;
+  font-size:24px;
+  margin-bottom:5px;
+}
+
+h2{
+  color:#2980b9;
+  font-size:18px;
+  margin-bottom:5px;
+}
+
+h3{
+  color:#555;
+  font-size:16px;
+  margin-bottom:20px;
+}
+ 
+input{
+  width:100%;
+  padding:10px;
+  margin:8px 0;
+  border:1px solid #ccc;
+  border-radius:6px;
+  box-sizing:border-box;
+  font-size:14px;
+}
+
+button{
+  width:100%;
+  padding:12px;
+  background:#2980b9;
+  color:white;
+  border:none;
+  border-radius:6px;
+  font-size:15px;
+  font-weight:bold;
+  cursor:pointer;
+  margin-top:10px;
+}
+
+button.hover{
+  background:#1f6391;
+}
+ 
+a{
+ display:inline-block;
+ margin-top:15px;
+ padding:10px 20px;
+ background:#e74c3c;
+ color:white;
+ border-radius:6px;
+ text-decoration:none;
+ font-weight:bold;
+}
+
+a:hover{
+ opacity:0.85;
+}
+</style>
+</head>
+<body>
+ <div class="card">
+  <h1>Student Result System</h1>
+  <h2>Admin Panel</h2>
+  <h3>Add Student Result</h3>
+  <form action="/addresult" method="POST">
+  <input type="text" name="rollno" placeholder="Roll Number">
+  <input type="text" name="subject" placeholder="Subject">
+  <input type="text" name="marks" placeholder="Marks">
+  <button type="submit">Add Result</button>
+ </form>
+ <a href="/index.html">Logout</a>
+</div>
+</body>
+</html>

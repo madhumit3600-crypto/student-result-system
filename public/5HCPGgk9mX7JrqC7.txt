@@ -1,0 +1,2 @@
+5HCPGgk9mX7JrqC7
+mongodb+srv://madhumit3600_db_user:5HCPGgk9mX7JrqC7@cluster0.6trj7a2.mongodb.net/?appName=Cluster0  
